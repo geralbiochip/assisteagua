@@ -48,3 +48,15 @@ html:is([lang|="en"],[lang|="es"],[lang|="fr"]) .bb-head{gap:10px}
 html:is([lang|="en"],[lang|="es"],[lang|="fr"]) .bb-head h2{font-size:13px}
 html:is([lang|="en"],[lang|="es"],[lang|="fr"]) .bb-group li{flex-basis:112px;width:112px;padding:6px 10px}
 }
+
+/* Cartoes: cor alternativa ao passar o rato, focar ou selecionar — AssisteAgua 20261127 */
+html body main :is(.card,.portfolio-card,.portfolio-item,.aa-project-card,.aa-team-card,.hw-card,.aa-new-card,.aa-card,.sv-card,.btu-process-card,.ac-diagram-card){transition:background-color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+html body main :is(.card,.portfolio-card,.portfolio-item,.aa-project-card,.aa-team-card,.hw-card,.aa-new-card,.aa-card,.sv-card,.btu-process-card,.ac-diagram-card):is(:hover,:focus-within,:active){background-color:#e6f4f9!important;border-color:#087fa8!important;box-shadow:0 8px 22px rgba(8,127,168,.16)!important}
+html body main :is(.portfolio-card,.portfolio-item,.aa-project-card,.card):is(:hover,:focus-within,:active) :is(h2,h3){color:#066887!important}
+html body main :is(.portfolio-item,.aa-project-card):is(:hover,:focus-within,:active) :is(.portfolio-item-info,.aa-project-card-body){background-color:#e6f4f9!important}
+@media(prefers-reduced-motion:reduce){html body main :is(.card,.portfolio-card,.portfolio-item,.aa-project-card,.aa-team-card,.hw-card,.aa-new-card,.aa-card,.sv-card,.btu-process-card,.ac-diagram-card){transition:none}}
+
+/* Icones dos cartoes de servicos — AssisteAgua 20261127 */
+html body main .card .aa-card-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#e6f4f9;color:#087fa8;margin:0 0 14px;transition:background-color .2s ease,color .2s ease}
+html body main .card:is(:hover,:focus-within,:active) .aa-card-icon{background:#fff;color:#066887}
+html body main .card .aa-card-icon svg{display:block}
