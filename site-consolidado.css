@@ -60,3 +60,18 @@ html body main :is(.portfolio-item,.aa-project-card):is(:hover,:focus-within,:ac
 html body main .card .aa-card-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#e6f4f9;color:#087fa8;margin:0 0 14px;transition:background-color .2s ease,color .2s ease}
 html body main .card:is(:hover,:focus-within,:active) .aa-card-icon{background:#fff;color:#066887}
 html body main .card .aa-card-icon svg{display:block}
+
+/* Botoes de contacto rapido na pagina inicial — AssisteAgua 20261127 */
+html body main .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 6px}
+html body main .hero-actions .button{margin:0!important;display:inline-flex;align-items:center;gap:8px}
+html body main .hero-actions .aa-btn-whatsapp{background:#0f7a40!important;border-color:#0f7a40!important;color:#fff!important}
+html body main .hero-actions .aa-btn-whatsapp:hover,html body main .hero-actions .aa-btn-whatsapp:focus-visible{background:#0b6232!important;border-color:#0b6232!important}
+html body main .hero-actions .aa-btn-call{background:#fff!important;border:1px solid #087fa8!important;color:#087fa8!important}
+html body main .hero-actions .aa-btn-call:hover,html body main .hero-actions .aa-btn-call:focus-visible{background:#e6f4f9!important;color:#066887!important}
+html body main .hero-actions .button:focus-visible{outline:3px solid #0b4f8a;outline-offset:3px}
+
+/* Titulo clicavel das zonas de intervencao — AssisteAgua 20261127 */
+html body main .home-coverage h2 a.home-coverage-link{color:inherit;text-decoration:none;border-bottom:2px solid transparent;transition:color .2s ease,border-color .2s ease}
+html body main .home-coverage h2 a.home-coverage-link::after{content:" \2192";font-weight:400}
+html body main .home-coverage h2 a.home-coverage-link:hover,html body main .home-coverage h2 a.home-coverage-link:focus-visible{color:#066887;border-bottom-color:#066887}
+html body main .home-coverage h2 a.home-coverage-link:focus-visible{outline:3px solid #0b4f8a;outline-offset:3px}
