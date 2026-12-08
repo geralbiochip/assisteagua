@@ -55,7 +55,7 @@ html body footer.aa-footer .af-grid .af-brand a.af-logo[href]::after{display:non
 }
 
 /* Novas ilustracoes e efeito hover — AssisteAgua 20261113-1256 */
-html body main .hero .page-illustration img[src*="conforto-casa"]{content:url("images/sobre-nos-nova.jpg")}
+html body main .hero .page-illustration img[src*="conforto-casa"]{content:url("images/sobre-nos-nova.webp")}
 html body main .hero img.home-scene,
 html body main .hero img[src*="conforto-casa"],
 html body main .hero img[src*="portfolio-ilustracao-atual"],
