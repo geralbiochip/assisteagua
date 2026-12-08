@@ -62,13 +62,15 @@
       }
 
       const lang = (document.documentElement.lang || 'pt').split('-')[0].toLowerCase();
-      const locale = {en:'en-GB',es:'es-ES',fr:'fr-FR'}[lang];
+      const locale = {en:'en-GB',es:'es-ES',fr:'fr-FR',de:'de-DE',it:'it-IT'}[lang];
       const n = value => value.toLocaleString(locale);
       const messages = {
         pt:(r,a,c) => 'Estimativa base: ' + r + ' BTU/h para ' + a + ' m². Recomendamos um equipamento comercial de ' + c + ' BTU.',
         en:(r,a,c) => 'Base estimate: ' + r + ' BTU/h for ' + a + ' m². We recommend a standard unit rated at ' + c + ' BTU.',
         es:(r,a,c) => 'Estimación base: ' + r + ' BTU/h para ' + a + ' m². Recomendamos un equipo comercial de ' + c + ' BTU.',
-        fr:(r,a,c) => 'Estimation de base : ' + r + ' BTU/h pour ' + a + ' m². Nous recommandons un appareil standard de ' + c + ' BTU.'
+        fr:(r,a,c) => 'Estimation de base : ' + r + ' BTU/h pour ' + a + ' m². Nous recommandons un appareil standard de ' + c + ' BTU.',
+        de:(r,a,c) => 'Basisschätzung: ' + r + ' BTU/h für ' + a + ' m². Wir empfehlen ein Standardgerät mit ' + c + ' BTU.',
+        it:(r,a,c) => 'Stima di base: ' + r + ' BTU/h per ' + a + ' m². Consigliamo un apparecchio standard da ' + c + ' BTU.'
       };
       resultVal.textContent = n(commercialBtu) + ' BTU (' + powerKw + ')';
       resultTip.textContent = (messages[lang] || messages.pt)(n(Math.round(rawBtu)), lang === 'pt' ? area : n(area), n(commercialBtu));

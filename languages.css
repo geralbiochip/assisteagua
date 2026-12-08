@@ -78,3 +78,6 @@ html body main .hero img[src*="contactos-ilustracao"],
 html body main .hero img[src*="sobre-nos-ilustracao"],
 html body main .hero img[src*="sobre-nos-nova"]{transition:none!important;transform:none!important}
 }
+
+html[lang=de] h1,html[lang=de] h2,html[lang=it] h1{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:700px){header .reference-header .language-switch{flex-wrap:wrap;justify-content:center}header .reference-header .language-switch a{min-width:32px}}
