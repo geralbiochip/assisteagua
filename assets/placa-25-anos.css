@@ -1,8 +1,0 @@
-html body .history-section .history-top.has-seals{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(260px,360px)!important;gap:48px!important;align-items:center!important}
-html body .history-section .history-top.has-seals .history-copy{grid-column:1!important;grid-row:1!important;min-width:0;max-width:none}
-html body .history-section .history-top.has-seals .history-placa{grid-column:2!important;grid-row:1!important;margin:0!important;width:100%!important;max-width:360px;justify-self:center;align-self:center}
-html body .history-placa img{display:block;width:100%;height:auto;mix-blend-mode:multiply;background:transparent}
-html body .history-section > .wrap > h2{margin-bottom:20px}
-html body .history-section .history-intro{font-size:1.15rem;line-height:1.6;margin-top:0}
-html body .history-section .history-text p{line-height:1.7;margin:0 0 14px}
-@media(max-width:900px){html body .history-section .history-top.has-seals{grid-template-columns:1fr!important;gap:24px!important}html body .history-section .history-top.has-seals .history-placa{grid-column:1!important;grid-row:2!important;max-width:300px}}
