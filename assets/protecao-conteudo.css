@@ -1,0 +1,8 @@
+html body{-webkit-touch-callout:none}
+html body *:not(input):not(textarea):not(select):not([contenteditable="true"]){-webkit-user-select:none!important;-moz-user-select:none!important;user-select:none!important;-webkit-touch-callout:none}
+html body input,html body textarea,html body select,html body [contenteditable="true"]{-webkit-user-select:text!important;-moz-user-select:text!important;user-select:text!important;-webkit-touch-callout:default}
+html body img,html body svg,html body canvas,html body video,html body picture{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
+html body ::selection{background:transparent}
+html body input::selection,html body textarea::selection{background:Highlight}
+html body img,html body picture,html body picture source,html body video{pointer-events:none!important}
+html body img{-webkit-user-select:none!important;user-select:none!important}
